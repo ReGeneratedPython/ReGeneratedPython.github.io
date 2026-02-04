@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RGP v4.5 | Next-Gen Programming</title>
+    <link rel="icon" type="image/x-icon" href="logo.ico">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/pyodide/v0.25.0/full/pyodide.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <img src="logo.ico" alt="RGP Logo" style="height: 30px; vertical-align: middle; margin-right: 10px;">
+            RGP<span>.v4.5</span>
+        </div>
+        <div class="nav-links">
+            <a href="#features">Features</a>
+            <a href="#ide">Playground</a>
+            <a href="rgp_v4.5.zip" class="btn-nav"><i class="fas fa-download"></i> Download</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Code with<br><span>Absolute Simplicity.</span></h1>
+            <p>RGP v4.5 is a powerful, human-readable language. Build GUIs, fetch web data, and control systems with zero boilerplate.</p>
+            <div class="cta-buttons">
+                <a href="rgp_v4.5.zip" class="btn-main"><i class="fab fa-windows"></i> Download .zip</a>
+                <a href="#ide" class="btn-sec">Try Online</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="features" class="features">
+        <div class="card">
+            <i class="fas fa-window-restore"></i>
+            <h3>GUI Module</h3>
+            <p>Create Windows apps in one line.</p>
+            <code>window "App" 400x300</code>
+        </div>
+        <div class="card">
+            <i class="fas fa-globe"></i>
+            <h3>Web Module</h3>
+            <p>Fetch API data effortlessly.</p>
+            <code>web "get" "api.url" to data</code>
+        </div>
+        <div class="card">
+            <i class="fas fa-terminal"></i>
+            <h3>System</h3>
+            <p>Full OS control & automation.</p>
+            <code>system "run" "notepad"</code>
+        </div>
+    </section>
+
+    <section id="ide" class="ide-section">
+        <h2>Live Playground</h2>
+        <div class="ide-container">
+            <div class="editor-wrap">
+                <div class="label">EDITOR</div>
+                <textarea id="editor" spellcheck="false">
+print [cyan] "Welcome to RGP v4.5"
+name = "Dev"
+print "Hello " + name
+x = 144
+val = sqrt x
+print "Sqrt of 144 is: " + val
+window "Test" 300x200
+print [green] "Done!"</textarea>
+            </div>
+            <div class="console-wrap">
+                <div class="label">CONSOLE OUTPUT</div>
+                <div id="output">Initializing System...</div>
+            </div>
+        </div>
+        <button onclick="runRGP()" class="btn-run">Run Code</button>
+    </section>
+
+    <footer>
+        <p>RGP Language &copy; 2026. <a href="https://github.com/YOUR_USER/YOUR_REPO">GitHub</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+# Python derleme klasörleri
+build/
+dist/
+__pycache__/
+*.spec
+
+# Gizlemek istediğin kaynak kodu
+main.py
+
+# Diğer gereksiz dosyalar
+.vscode/
+.idea/
+storage.json
